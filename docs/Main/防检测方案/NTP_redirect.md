@@ -30,7 +30,6 @@ title: NTP 服务劫持
 iptables -t nat -N ntp_force_local
 iptables -t nat -I PREROUTING -p udp --dport 123 -j ntp_force_local
 iptables -t nat -A ntp_force_local -j DNAT --to-destination 192.168.1.1
-iptables -t nat -A ntp_force_local -j MASQUERADE
 ```
 
 其中`192.168.1.1`为OpenWrt网关地址，需要按实际情况填写。
