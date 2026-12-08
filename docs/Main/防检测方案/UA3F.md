@@ -4,7 +4,7 @@ title: UA3F
 
 # UA3F
 
-> UA3F（Advanced HTTP(S) Rewriting Proxy）是一个高级 HTTP(S) 流量重写代理，可在 HTTP、SOCKS5、TPROXY、REDIRECT 与 NFQUEUE 模式下透明重写请求 / 响应 Header 与 Body，也可按规则执行 URL 重定向、拒绝或丢弃请求。除 HTTP 重写外，UA3F 还支持 L3 网络层特征重写（TTL、IPID、TCP Timestamp 等）与 Desync 混淆注入，常用于干扰 DPI 设备的流重组行为。
+> UA3F 是一个高级 HTTP(S) 流量重写代理，可在 HTTP、SOCKS5、TPROXY、REDIRECT 与 NFQUEUE 模式下透明重写请求 / 响应 Header 与 Body，也可按规则执行 URL 重定向、拒绝或丢弃请求。除 HTTP 重写外，UA3F 还支持 TTL、IPID、TCP Timestamp 等 L3 网络层特征重写与 Desync 混淆注入，常用于干扰 DPI 设备的流重组行为。
 
 ## 主要作用
 
@@ -65,7 +65,7 @@ http://ua-check.stagoh.com
 
 ---
 
-### 2.配合代理（抗DPI）
+### 2. 配合代理抗 DPI
 
 👉 安装 [ShellCrash](https://github.com/juewuy/ShellCrash/blob/dev/README_CN.md)
 
@@ -80,7 +80,7 @@ http://ua-check.stagoh.com
 | 启用域名嗅探: `ON` |
 | 过滤非常用端口: `OFF` |
 
-#### 导入快捷规则（针对检测微信UID的情况）
+#### 导入快捷规则，用于应对微信 DPI 检测
 
 | 导入配置文件前先在指定位置填入节点订阅 | 配置文件 |
 | --- | --- |
