@@ -27,7 +27,7 @@ https://fuhuafash.github.io/campus-network-guide/
 
 ### 📦 现成规则集
 
-针对微信 UID 检测，仓库根目录有两份 ShellCrash 能直接导入的配置：
+针对微信检测，仓库根目录有两份 ShellCrash 配置（在 `proxy-providers` 中填入订阅链接后即可导入使用）：
 
 | UA3F 工作模式 | 配置文件 |
 | :--- | :--- |
@@ -47,10 +47,10 @@ docs/
 ├── Main/
 │   ├── getting-started.md
 │   ├── about.md
-│   ├── 传统检测/                TTL / UA / DHCP / MAC / NTP
+│   ├── 传统检测/                TTL / UA / DHCP / MAC
 │   ├── 深度包检测/              DPI
-│   ├── 另类检测/
-│   └── 防检测方案/
+│   ├── 另类检测/                Domain / NTP / TCP_connects / TCP_syn
+│   └── 防检测方案/              UA3F / NTP_redirect / config
 ├── public/mascot_pack/         Neuro基米，构建时生成
 └── .vitepress/
     ├── config.mts              站点配置

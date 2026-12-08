@@ -30,9 +30,9 @@ User-Agent 是 HTTP/HTTPS 请求头（Header）中的一个字符串字段。它
 
 从 iOS 26（Safari 26.0）开始，Safari 的 UA 中 **`iPhone OS` 后面的系统版本号不再反映真实系统版本**，而是被固定为 **`18_6`**（即 iOS 26 发布前最后一个版本）。这不是解析错误，而是 **Apple 有意为之的“版本冻结”策略**，目的是削弱用户被动指纹追踪。
 
-**第三方浏览器的差异**：Chrome 等基于 Chromium 的浏览器和 Firefox 上的 UA **不受冻结影响**，仍会报告真实的系统版本。
+**第三方浏览器的差异**：在 iOS 上，Chrome 等基于 Chromium 的浏览器和 Firefox 上的 UA **不受 Safari 26 此项冻结影响**，仍会报告真实的系统版本；但在桌面端及 Android 上，Chrome 等浏览器同样推行了 User-Agent Reduction 冻结/精简策略。
 
-macOS 上的 Safari 早在 2017 年就已将系统版本冻结在 `10_15_7`（macOS Catalina 的版本号），无论实际运行的是 macOS 15 Sequoia 还是 macOS 26 Tahoe，Safari 的 UA 中永远是 `Intel Mac OS X 10_15_7`。
+macOS 上的 Safari 从 macOS 11 Big Sur（2020 年）起就已将系统版本冻结在 `10_15_7`（macOS Catalina 的版本号），无论实际运行的是 macOS 15 Sequoia 还是 macOS 26 Tahoe，Safari 的 UA 中永远是 `Intel Mac OS X 10_15_7`。
 
 ### 参考文章
 

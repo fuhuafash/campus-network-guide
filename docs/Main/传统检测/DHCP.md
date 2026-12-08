@@ -18,7 +18,7 @@ DHCP（Dynamic Host Configuration Protocol，动态主机配置协议）用于�
 
 校园网 DHCP 服务器或探针根据请求报文中的 Option 特征判断客户端类型：
 
-| 操作系统类型 | Option 55 请求参数序列 (Prl) | Option 60 厂商标识特征 (Vendor Class ID) |
+| 操作系统类型 | Option 55 请求参数序列 (PRL) | Option 60 厂商标识特征 (Vendor Class ID) |
 | --- | --- | --- |
 | **Windows 10/11** | `1, 3, 6, 15, 31, 33, 43, 44, 46, 47, 119, 121, 249, 252, 114` | `MSFT 5.0` |
 | **现代 Android** | `1, 3, 6, 15, 26, 28, 51, 58, 59, 43, 114, 108` | `android-dhcp-<版本号>` |

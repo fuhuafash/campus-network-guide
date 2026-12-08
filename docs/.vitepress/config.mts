@@ -17,7 +17,7 @@ export default defineConfig({
   extends: teekConfig,
   base: '/campus-network-guide/',
   title: "校园网防多设备检测指南",
-  description: "一份详细的指南帮助你的绕过校园网的多设备检测",
+  description: "一份详细的指南帮助你绕过校园网的多设备检测",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [

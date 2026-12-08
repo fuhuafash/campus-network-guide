@@ -45,7 +45,7 @@ title: UA3F
 
 ### 1.不需要代理
 
-``` bash
+``` text
 👉 通用设置 - 服务模式 - 选择`TPROXY`
 
 👉 通用设置 - 重写策略 - 选择全局重写
@@ -67,18 +67,18 @@ http://ua-check.stagoh.com
 
 ### 2.配合代理（抗DPI）
 
-👉 安装[shellcrash](https://github.com/juewuy/ShellCrash/blob/dev/README_CN.md)
+👉 安装 [ShellCrash](https://github.com/juewuy/ShellCrash/blob/dev/README_CN.md)
 
-👉 配置shellcrash
+👉 配置 ShellCrash
 
-⚠️ 由于shellcrash脚本优先级大于配置文件，需要注意以下选项的设置：
+⚠️ 由于 ShellCrash 脚本优先级大于配置文件，需要注意以下选项的设置：
 
 | 脚本配置 |
 | --- |
 | 路由模式设置: `Tproxy模式` |
 | 过滤CN_IP列表: `OFF` |
 | 启用域名嗅探: `ON` |
-|过滤非常用端口: `OFF` |
+| 过滤非常用端口: `OFF` |
 
 #### 导入快捷规则（针对检测微信UID的情况）
 

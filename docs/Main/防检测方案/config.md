@@ -4,7 +4,7 @@ title: Campusinternet-TPROXY 配置说明
 
 # Campusinternet-TPROXY.yaml 配置说明
 
-该配置文件适用于 **ShellClash（Mihomo / Clash.Meta 内核）** 的 **TPROXY 透明代理**模式，专为校园网多设备防检测环境设计。它通过在路由器层面对敏感流量进行**加密代理、域名嗅探、DNS 加密与特征隔离**，避免校园网出口探针捕获到多终端混合特征，同时兼顾国内直连、游戏低延迟与海外 AI 服务分流。
+该配置文件适用于 **ShellCrash（Mihomo / Clash.Meta 内核）** 的 **TPROXY 透明代理**模式，专为校园网多设备防检测环境设计。它通过在路由器层面对敏感流量进行**加密代理、域名嗅探、DNS 加密与特征隔离**，避免校园网出口探针捕获到多终端混合特征，同时兼顾国内直连、游戏低延迟与海外 AI 服务分流。
 
 ::: info 快速开始
 使用前，请务必在 `proxy-providers` -> `Global-ISP` 的 `url` 字段中填入你的机场订阅链接，否则所有代理策略组将无法拉取节点。
@@ -64,7 +64,7 @@ title: Campusinternet-TPROXY 配置说明
 
 1. **局域网与基础直连**：放行局域网 IP（`GEOIP,LAN,DIRECT,no-resolve`），并将 `bing.com` 与 `SteamCN` 导向 `CN` 直连，保障国内下载速度。
 2. **游戏与反作弊直连**：将《三角洲行动》（Delta Force）、腾讯反作弊（ACE / `anticheatexpert.com`）、GCloud 联机框架及 WeGame 相关域名强制 `DIRECT`，避免游戏高延迟或触发异地风控。
-3. **反监控与安全上报拦截（`REJECT`）**：屏蔽小米安全/反诈引擎（`*.sec.miui.com`、`*.engine.miui.com`）、信通院（`eps.caict.ac.cn`）及部分第三方遥测域名。
+3. **反监控与安全上报拦截（`REJECT`）**：屏蔽小米安全/反诈引擎（`flash.sec.miui.com`、`fraud-detection.engine.miui.com`、`detection-aigc.engine.miui.com`）、信通院（`eps.caict.ac.cn`）及部分第三方遥测域名。
 4. **防检测代理规则**：依次匹配 `WeChat&QQ` 与 `特征域名`。
 5. **AI 与苹果生态分流**：将 Apple Intelligence 相关域名及 `AI` 规则集导向非香港地区节点。
 6. **国内流量直连**：通过 `China` 域名规则集与 `GEOIP,CN` 将大陆流量分流至 `CN`。

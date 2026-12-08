@@ -49,7 +49,7 @@ HTTPS（TLS）加密保护的是**握手完成后的应用层数据内容**（�
 
 - **IETF**: [RFC 9849: TLS Encrypted Client Hello](https://www.rfc-editor.org/info/rfc9849/)
 - **Apple Support**: [Use Apple products on enterprise networks](https://support.apple.com/en-us/101555)
-- **Microsoft Learn**: [Connection endpoints for Windows](https://learn.microsoft.com/en-us/windows-365/link/connection-endpoints)
+- **Microsoft Learn**: [Connection endpoints for Windows 11](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints)
 
 :::
 
